@@ -1,0 +1,470 @@
+{
+  "sequence": 1054,
+  "users": [
+    {
+      "id": "U-1001",
+      "role": "ADMIN",
+      "username": "admin",
+      "name": "System Admin",
+      "email": "admin@cinema.test",
+      "passwordHash": "MCmo2u4eJ769HxzHdOFFSw==:+R+twXL6dVrLI6qJQyDMPYy8bhUY/Zs3n6cxoH9CPUQ="
+    },
+    {
+      "id": "U-1002",
+      "role": "CUSTOMER",
+      "username": "sara",
+      "name": "Sara Ahmed",
+      "email": "sara@cinema.test",
+      "passwordHash": "aRUxs4itmNGIxzuUUTKl4g==:tykK2GKPo+GqJzMPMoR8vEpXPNzyexca0O/9q/4DYU8="
+    }
+  ],
+  "movies": [
+    {
+      "id": "M-1003",
+      "title": "Beyond the Stars",
+      "duration": 140,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": "M-1004",
+      "title": "Cairo Nights",
+      "duration": 105,
+      "genre": "Comedy"
+    },
+    {
+      "id": "M-1005",
+      "title": "Last Mission",
+      "duration": 120,
+      "genre": "Action"
+    }
+  ],
+  "halls": [
+    {
+      "id": "H-1006",
+      "name": "Hall 1",
+      "seats": [
+        "SSSSSSSSSS",
+        "SSSSSSSSSS",
+        "SSSSSSSSSS",
+        "SSSSSSSSSS",
+        "SSSSSSSSSS",
+        "SSSSSSSSSS",
+        "SSSSSSSSSS",
+        "SSSSSSSSSS"
+      ]
+    },
+    {
+      "id": "H-1007",
+      "name": "VIP Hall",
+      "seats": [
+        "SSSSSSSS",
+        "SSSSSSSS",
+        "SSSSSSSS",
+        "SSSSSSSS",
+        "SSSSSSSS"
+      ]
+    }
+  ],
+  "shows": [
+    {
+      "id": "S-1008",
+      "movieId": "M-1004",
+      "hallId": "H-1007",
+      "dateTime": "2026-12-09T00:02",
+      "price": "150"
+    },
+    {
+      "id": "S-1009",
+      "movieId": "M-1003",
+      "hallId": "H-1006",
+      "dateTime": "2026-12-09T18:00",
+      "price": "120"
+    },
+    {
+      "id": "S-1010",
+      "movieId": "M-1005",
+      "hallId": "H-1006",
+      "dateTime": "2026-12-09T21:30",
+      "price": "100"
+    },
+    {
+      "id": "S-1011",
+      "movieId": "M-1004",
+      "hallId": "H-1007",
+      "dateTime": "2026-12-10T20:00",
+      "price": "150"
+    },
+    {
+      "id": "S-1012",
+      "movieId": "M-1003",
+      "hallId": "H-1006",
+      "dateTime": "2026-12-12T19:00",
+      "price": "120"
+    },
+    {
+      "id": "S-1013",
+      "movieId": "M-1003",
+      "hallId": "H-1006",
+      "dateTime": "2026-12-05T18:00",
+      "price": "120"
+    },
+    {
+      "id": "S-1014",
+      "movieId": "M-1005",
+      "hallId": "H-1006",
+      "dateTime": "2026-12-06T18:00",
+      "price": "100"
+    },
+    {
+      "id": "S-1015",
+      "movieId": "M-1004",
+      "hallId": "H-1007",
+      "dateTime": "2026-12-07T20:00",
+      "price": "150"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "B-1016",
+      "showId": "S-1013",
+      "customerId": "U-1002",
+      "seat": "C4",
+      "status": "USED",
+      "createdAt": "2026-12-05T15:00",
+      "price": "120"
+    },
+    {
+      "id": "B-1019",
+      "showId": "S-1013",
+      "customerId": "U-1002",
+      "seat": "C5",
+      "status": "USED",
+      "createdAt": "2026-12-05T15:00",
+      "price": "120"
+    },
+    {
+      "id": "B-1022",
+      "showId": "S-1013",
+      "customerId": "U-1002",
+      "seat": "C6",
+      "status": "USED",
+      "createdAt": "2026-12-05T15:00",
+      "price": "120"
+    },
+    {
+      "id": "B-1025",
+      "showId": "S-1013",
+      "customerId": "U-1002",
+      "seat": "D4",
+      "status": "USED",
+      "createdAt": "2026-12-05T15:00",
+      "price": "120"
+    },
+    {
+      "id": "B-1028",
+      "showId": "S-1013",
+      "customerId": "U-1002",
+      "seat": "D5",
+      "status": "USED",
+      "createdAt": "2026-12-05T15:00",
+      "price": "120"
+    },
+    {
+      "id": "B-1031",
+      "showId": "S-1014",
+      "customerId": "U-1002",
+      "seat": "B2",
+      "status": "USED",
+      "createdAt": "2026-12-06T15:00",
+      "price": "100"
+    },
+    {
+      "id": "B-1034",
+      "showId": "S-1014",
+      "customerId": "U-1002",
+      "seat": "B3",
+      "status": "USED",
+      "createdAt": "2026-12-06T15:00",
+      "price": "100"
+    },
+    {
+      "id": "B-1037",
+      "showId": "S-1015",
+      "customerId": "U-1002",
+      "seat": "A1",
+      "status": "USED",
+      "createdAt": "2026-12-07T17:00",
+      "price": "150"
+    },
+    {
+      "id": "B-1040",
+      "showId": "S-1015",
+      "customerId": "U-1002",
+      "seat": "A2",
+      "status": "USED",
+      "createdAt": "2026-12-07T17:00",
+      "price": "150"
+    },
+    {
+      "id": "B-1043",
+      "showId": "S-1015",
+      "customerId": "U-1002",
+      "seat": "A3",
+      "status": "USED",
+      "createdAt": "2026-12-07T17:00",
+      "price": "150"
+    },
+    {
+      "id": "B-1046",
+      "showId": "S-1010",
+      "customerId": "U-1002",
+      "seat": "A1",
+      "status": "PAID",
+      "createdAt": "2026-12-08T23:22:18.045116500",
+      "price": "100"
+    },
+    {
+      "id": "B-1047",
+      "showId": "S-1010",
+      "customerId": "U-1002",
+      "seat": "A2",
+      "status": "PAID",
+      "createdAt": "2026-12-08T23:22:18.045116500",
+      "price": "100"
+    },
+    {
+      "id": "B-1048",
+      "showId": "S-1010",
+      "customerId": "U-1002",
+      "seat": "A3",
+      "status": "PAID",
+      "createdAt": "2026-12-08T23:22:18.045116500",
+      "price": "100"
+    }
+  ],
+  "payments": [
+    {
+      "id": "P-1017",
+      "bookingId": "B-1016",
+      "amount": "120",
+      "status": "COMPLETED",
+      "date": "2026-12-05T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1020",
+      "bookingId": "B-1019",
+      "amount": "120",
+      "status": "COMPLETED",
+      "date": "2026-12-05T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1023",
+      "bookingId": "B-1022",
+      "amount": "120",
+      "status": "COMPLETED",
+      "date": "2026-12-05T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1026",
+      "bookingId": "B-1025",
+      "amount": "120",
+      "status": "COMPLETED",
+      "date": "2026-12-05T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1029",
+      "bookingId": "B-1028",
+      "amount": "120",
+      "status": "COMPLETED",
+      "date": "2026-12-05T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1032",
+      "bookingId": "B-1031",
+      "amount": "100",
+      "status": "COMPLETED",
+      "date": "2026-12-06T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1035",
+      "bookingId": "B-1034",
+      "amount": "100",
+      "status": "COMPLETED",
+      "date": "2026-12-06T15:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1038",
+      "bookingId": "B-1037",
+      "amount": "150",
+      "status": "COMPLETED",
+      "date": "2026-12-07T17:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1041",
+      "bookingId": "B-1040",
+      "amount": "150",
+      "status": "COMPLETED",
+      "date": "2026-12-07T17:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1044",
+      "bookingId": "B-1043",
+      "amount": "150",
+      "status": "COMPLETED",
+      "date": "2026-12-07T17:00",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1049",
+      "bookingId": "B-1046",
+      "amount": "100",
+      "status": "COMPLETED",
+      "date": "2026-12-08T23:22:30.084272800",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1051",
+      "bookingId": "B-1047",
+      "amount": "100",
+      "status": "COMPLETED",
+      "date": "2026-12-08T23:22:30.084272800",
+      "method": "Cash"
+    },
+    {
+      "id": "P-1053",
+      "bookingId": "B-1048",
+      "amount": "100",
+      "status": "COMPLETED",
+      "date": "2026-12-08T23:22:30.084272800",
+      "method": "Cash"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T-1018",
+      "bookingId": "B-1016",
+      "movie": "Beyond the Stars",
+      "hall": "Hall 1",
+      "showTime": "2026-12-05T18:00",
+      "seat": "C4",
+      "price": "120"
+    },
+    {
+      "id": "T-1021",
+      "bookingId": "B-1019",
+      "movie": "Beyond the Stars",
+      "hall": "Hall 1",
+      "showTime": "2026-12-05T18:00",
+      "seat": "C5",
+      "price": "120"
+    },
+    {
+      "id": "T-1024",
+      "bookingId": "B-1022",
+      "movie": "Beyond the Stars",
+      "hall": "Hall 1",
+      "showTime": "2026-12-05T18:00",
+      "seat": "C6",
+      "price": "120"
+    },
+    {
+      "id": "T-1027",
+      "bookingId": "B-1025",
+      "movie": "Beyond the Stars",
+      "hall": "Hall 1",
+      "showTime": "2026-12-05T18:00",
+      "seat": "D4",
+      "price": "120"
+    },
+    {
+      "id": "T-1030",
+      "bookingId": "B-1028",
+      "movie": "Beyond the Stars",
+      "hall": "Hall 1",
+      "showTime": "2026-12-05T18:00",
+      "seat": "D5",
+      "price": "120"
+    },
+    {
+      "id": "T-1033",
+      "bookingId": "B-1031",
+      "movie": "Last Mission",
+      "hall": "Hall 1",
+      "showTime": "2026-12-06T18:00",
+      "seat": "B2",
+      "price": "100"
+    },
+    {
+      "id": "T-1036",
+      "bookingId": "B-1034",
+      "movie": "Last Mission",
+      "hall": "Hall 1",
+      "showTime": "2026-12-06T18:00",
+      "seat": "B3",
+      "price": "100"
+    },
+    {
+      "id": "T-1039",
+      "bookingId": "B-1037",
+      "movie": "Cairo Nights",
+      "hall": "VIP Hall",
+      "showTime": "2026-12-07T20:00",
+      "seat": "A1",
+      "price": "150"
+    },
+    {
+      "id": "T-1042",
+      "bookingId": "B-1040",
+      "movie": "Cairo Nights",
+      "hall": "VIP Hall",
+      "showTime": "2026-12-07T20:00",
+      "seat": "A2",
+      "price": "150"
+    },
+    {
+      "id": "T-1045",
+      "bookingId": "B-1043",
+      "movie": "Cairo Nights",
+      "hall": "VIP Hall",
+      "showTime": "2026-12-07T20:00",
+      "seat": "A3",
+      "price": "150"
+    },
+    {
+      "id": "T-1050",
+      "bookingId": "B-1046",
+      "movie": "Last Mission",
+      "hall": "Hall 1",
+      "showTime": "2026-12-09T21:30",
+      "seat": "A1",
+      "price": "100"
+    },
+    {
+      "id": "T-1052",
+      "bookingId": "B-1047",
+      "movie": "Last Mission",
+      "hall": "Hall 1",
+      "showTime": "2026-12-09T21:30",
+      "seat": "A2",
+      "price": "100"
+    },
+    {
+      "id": "T-1054",
+      "bookingId": "B-1048",
+      "movie": "Last Mission",
+      "hall": "Hall 1",
+      "showTime": "2026-12-09T21:30",
+      "seat": "A3",
+      "price": "100"
+    }
+  ]
+}
